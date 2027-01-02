@@ -1,6 +1,6 @@
 # Foundation Audit SPI 🔌
 
-Service Provider Interface (SPI) for the IQKV platform's audit logging system. Defines the core contracts and interfaces that decouple domain services from specific audit storage and publishing implementations.
+Service Provider Interface (SPI) for the iQ Key Value platform's audit logging system. Defines the core contracts and interfaces that decouple domain services from specific audit storage and publishing implementations.
 
 ## About
 

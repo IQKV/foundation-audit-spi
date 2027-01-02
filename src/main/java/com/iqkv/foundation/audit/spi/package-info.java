@@ -2,11 +2,11 @@
  * Service Provider Interface (SPI) for the Audit subsystem.
  *
  * <p>This module defines the contracts and abstractions that allow different
- * audit log implementations to be plugged into the IQKV platform without
+ * audit log implementations to be plugged into the iQ Key Value platform without
  * tight coupling.
  *
  * <h2>Core Philosophy</h2>
- * <p>The IQKV platform follows the principle of flexibility and "no vendor lock-in".
+ * <p>The iQ Key Value platform follows the principle of flexibility and "no vendor lock-in".
  * This SPI package provides the official contract that any audit provider
  * (default implementation, custom solution, or third-party integration)
  * must follow.
